@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "mode": "mini-app",
+  "appModel": "standalone",
+  "slug": "shielded-launch",
+  "artifactId": "vaultui_shielded-launch_01MAGVN9RAA8RVRTV6HDPEH8HH",
+  "name": "shielded-launch",
+  "displayTitle": {
+    "en": "Shielded Fixed-Denomination Launch",
+    "zh": "隐私固定面额预售",
+    "ko": "실드 고정 금액 프리세일"
+  },
+  "match": {
+    "bindings": []
+  },
+  "walletChains": [
+    97
+  ],
+  "walletContracts": [
+    {
+      "id": "shielded-launcher-factory",
+      "chainId": 97,
+      "address": "0x0000000000000000000000000000000000000097",
+      "allow": [],
+      "read": [
+        "function resolveLauncher(address launcher) view returns (address)",
+        "function latestLauncher() view returns (address)",
+        "function launcherCount() view returns (uint256)",
+        "function launcherAt(uint256 index) view returns (address)"
+      ],
+      "resolvedContracts": [
+        {
+          "id": "shielded-launcher",
+          "resolver": "function resolveLauncher(address launcher) view returns (address)",
+          "allow": [
+            "function commit(bytes32 commitment) payable",
+            "function launch()",
+            "function claim(bytes32 secret, address recipient)",
+            "function refund(bytes32 commitment)"
+          ],
+          "read": [
+            "function name() view returns (string)",
+            "function symbol() view returns (string)",
+            "function denomination() view returns (uint256)",
+            "function minCommits() view returns (uint256)",
+            "function maxCommits() view returns (uint256)",
+            "function commitCount() view returns (uint256)",
+            "function raised() view returns (uint256)",
+            "function saleDeadline() view returns (uint256)",
+            "function launched() view returns (bool)",
+            "function canLaunch() view returns (bool)",
+            "function canRefund() view returns (bool)",
+            "function phase() view returns (uint8)",
+            "function token() view returns (address)",
+            "function pool() view returns (address)",
+            "function tokensPerCommit() view returns (uint256)",
+            "function claimedCount() view returns (uint256)",
+            "function commitments(bytes32 commitment) view returns (bool)",
+            "function nullifiers(bytes32 nullifier) view returns (bool)",
+            "function committerOf(bytes32 commitment) view returns (address)",
+            "function refunded(bytes32 commitment) view returns (bool)"
+          ],
+          "maxValueWei": "10000000000000000000"
+        }
+      ]
+    }
+  ],
+  "i18n": [
+    "en",
+    "zh",
+    "ko"
+  ]
+}

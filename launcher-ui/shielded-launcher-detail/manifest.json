@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "kind": "launcher-ui",
+  "artifactId": "shielded-launcher-detail",
+  "name": "Shielded Fixed-Denomination Launch",
+  "chainId": 97,
+  "factoryAddress": "0x0000000000000000000000000000000000000097",
+  "configContract": "launcher-detail/v1",
+  "surfaces": [
+    "launcher-ui"
+  ],
+  "entry": "Component.tsx",
+  "reads": {
+    "denomination": {
+      "functionName": "denomination",
+      "returns": "uint256"
+    },
+    "minCommits": {
+      "functionName": "minCommits",
+      "returns": "uint256"
+    },
+    "maxCommits": {
+      "functionName": "maxCommits",
+      "returns": "uint256"
+    },
+    "commitCount": {
+      "functionName": "commitCount",
+      "returns": "uint256"
+    },
+    "raisedWei": {
+      "functionName": "raised",
+      "returns": "uint256"
+    },
+    "saleDeadline": {
+      "functionName": "saleDeadline",
+      "returns": "uint256"
+    },
+    "launched": {
+      "functionName": "launched",
+      "returns": "bool"
+    },
+    "canLaunch": {
+      "functionName": "canLaunch",
+      "returns": "bool"
+    },
+    "canRefund": {
+      "functionName": "canRefund",
+      "returns": "bool"
+    },
+    "phase": {
+      "functionName": "phase",
+      "returns": "uint256"
+    },
+    "tokenAddress": {
+      "functionName": "token",
+      "returns": "address"
+    },
+    "poolAddress": {
+      "functionName": "pool",
+      "returns": "address"
+    },
+    "tokensPerCommit": {
+      "functionName": "tokensPerCommit",
+      "returns": "uint256"
+    },
+    "claimedCount": {
+      "functionName": "claimedCount",
+      "returns": "uint256"
+    }
+  },
+  "transactions": {
+    "actions": {
+      "launch": "nonpayable"
+    }
+  }
+}

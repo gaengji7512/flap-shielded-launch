@@ -1,0 +1,22 @@
+# dependencies & builds
+node_modules/
+out/
+cache/
+dist/
+.next/
+*.tsbuildinfo
+broadcast/
+test-results/
+playwright-report/
+
+# secrets
+.env
+.env.*
+*.key
+*.pem
+keystore/
+.testnet-deployer*
+
+# OS / editor
+.DS_Store
+*.log

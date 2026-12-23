@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 0%;
+  --foreground: 0 0% 98%;
+  --card: 0 0% 100% / 0.04;
+  --card-foreground: 0 0% 98%;
+  --muted: 0 0% 100% / 0.06;
+  --muted-foreground: 240 5% 65%;
+  --border: 0 0% 100% / 0.1;
+  --input: 0 0% 100% / 0.12;
+  --ring: 220 100% 64%;
+  --primary: 220 100% 64%;
+  --primary-foreground: 210 20% 98%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --nav: 4rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #05070b;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  background: #05070b;
+  color: hsl(var(--foreground));
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+input,
+textarea,
+select {
+  color-scheme: dark;
+}
+
+input::selection,
+textarea::selection {
+  background: hsl(var(--primary) / 0.45);
+  color: white;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus {
+  -webkit-text-fill-color: white;
+  caret-color: white;
+  box-shadow: 0 0 0 1000px #0a0d14 inset;
+  transition: background-color 999999s ease-out;
+}
+
+.ui20-connect-chamfer {
+  --ui20-chamfer-path: polygon(10px 0, calc(100% - 4px) 0, 100% 4px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 4px 100%, 0 calc(100% - 4px), 0 10px);
+  background: var(--ui20-chamfer-border, #d0ff00) !important;
+  border: none !important;
+  clip-path: var(--ui20-chamfer-path);
+  position: relative;
+}
+
+.ui20-connect-chamfer::before {
+  background: var(--ui20-chamfer-bg, #000000);
+  clip-path: var(--ui20-chamfer-path);
+  content: "";
+  inset: 1px;
+  pointer-events: none;
+  position: absolute;
+}
+
+.ui20-connect-chamfer > * {
+  position: relative;
+  z-index: 1;
+}
+
+.mini-app-artifact-shell:fullscreen {
+  background: #1d1d1d;
+  height: 100vh;
+  width: 100vw;
+}
+
+.mini-app-artifact-shell:fullscreen .mini-app-artifact-content {
+  height: 100vh;
+  max-height: 100vh;
+  width: 100vw;
+}
+
+.vault-preview-taxinfo-shell:fullscreen {
+  background: #010202;
+  height: 100vh;
+  width: 100vw;
+}
