@@ -116,6 +116,23 @@ yarn app:verify-package dist/shielded-launch.zip                # ok: true
 
 ---
 
+## Live Deployment — BNB Chain Testnet (chainId 97)
+
+Deployed on Dec 23, 2026 (KST) from the testnet-only deployer `0x4D0eadF28022180cF8DEa2Fa4249cD3Dff997Cee`.
+
+| Contract | Address | Deployment tx |
+|---|---|---|
+| `ShieldedLauncherFactory` | [`0xA7e901f89b46d771E83Cce30C93CEcbB431bA5DB`](https://testnet.bscscan.com/address/0xA7e901f89b46d771E83Cce30C93CEcbB431bA5DB) | [`0xa6f69299…1ff94b`](https://testnet.bscscan.com/tx/0xa6f692990dcbfa6c23c52d53817cee65f587568166ee8df3b20624e9f41ff94b) |
+| UpgradeableBeacon | [`0xcc20c7b9a821b2364598f2549B8911ED3545862f`](https://testnet.bscscan.com/address/0xcc20c7b9a821b2364598f2549B8911ED3545862f) | same tx as factory |
+| `ShieldedLauncher` implementation | [`0xB4F62FC97B94b02f3BD234d751e89EA04655276F`](https://testnet.bscscan.com/address/0xB4F62FC97B94b02f3BD234d751e89EA04655276F) | same tx as factory |
+| Demo `ShieldedLauncher` (SHLD) | [`0x8D85185C003399Af0c75e1946fE68C0a111c5916`](https://testnet.bscscan.com/address/0x8D85185C003399Af0c75e1946fE68C0a111c5916) | [`0x8eb0a79e…ffc2b`](https://testnet.bscscan.com/tx/0x8eb0a79e55332216b917c745e320b2c4a1250a42ca2078acc1b4ff1149effc2b) (via Pool Launch Portal `newLauncher`) |
+
+Demo launcher parameters: denomination **0.5 tBNB**, min commits **6**, max commits **6** (hardcap **3.0 tBNB**, above the Portal `creationFloor` for a 50% pool), sale deadline **Jan 22, 2027 16:49 KST** (30 days), so it stays open for commits through the hackathon and judging. Anyone can commit `0.5 tBNB` from the Mini App.
+
+The live factory address is wired into both UI packages (`ui-template/src/vaults/shielded-launch/manifest.json`, `Component.tsx`, and `launcher-ui/shielded-launcher-detail/manifest.json`). The final submission ZIPs in `artifacts/` use this address.
+
+---
+
 ## 6. Deploying to BNB Chain Testnet & Requesting Flap Preview Links
 
 1. **Prepare a BSC Testnet wallet** funded with tBNB:
@@ -129,7 +146,7 @@ yarn app:verify-package dist/shielded-launch.zip                # ok: true
      --rpc-url https://bsc-testnet-dataseed.bnbchain.org \
      --broadcast
    ```
-3. **Update the deployed factory address in both UI manifests** (replace placeholder `0x0000000000000000000000000000000000000097`):
+3. **Update the deployed factory address in both UI manifests** (currently the live factory `0xA7e901f89b46d771E83Cce30C93CEcbB431bA5DB`; the original placeholder was `0x0000000000000000000000000000000000000097`):
    - `ui-template/src/vaults/shielded-launch/manifest.json`
    - `ui-template/src/vaults/shielded-launch/Component.tsx` (`FACTORY_ADDRESS`)
    - `launcher-ui/shielded-launcher-detail/manifest.json`

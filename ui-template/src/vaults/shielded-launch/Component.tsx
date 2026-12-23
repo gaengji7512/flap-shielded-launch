@@ -8,7 +8,7 @@ import { AddressLink, Alert, Button, Card, CopyButton, Input, StatusBadge } from
 import { SHIELDED_FACTORY_ABI, SHIELDED_LAUNCHER_ABI } from "./VaultABI";
 
 const CHAIN_ID = 97n;
-const FACTORY_ADDRESS = "0x0000000000000000000000000000000000000097" as const;
+const FACTORY_ADDRESS = "0xA7e901f89b46d771E83Cce30C93CEcbB431bA5DB" as const;
 
 type TabId = "commit" | "launch" | "claim" | "refund";
 

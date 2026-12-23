@@ -4,7 +4,7 @@
   "artifactId": "shielded-launcher-detail",
   "name": "Shielded Fixed-Denomination Launch",
   "chainId": 97,
-  "factoryAddress": "0x0000000000000000000000000000000000000097",
+  "factoryAddress": "0xA7e901f89b46d771E83Cce30C93CEcbB431bA5DB",
   "configContract": "launcher-detail/v1",
   "surfaces": [
     "launcher-ui"

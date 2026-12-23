@@ -20,7 +20,7 @@
     {
       "id": "shielded-launcher-factory",
       "chainId": 97,
-      "address": "0x0000000000000000000000000000000000000097",
+      "address": "0xA7e901f89b46d771E83Cce30C93CEcbB431bA5DB",
       "allow": [],
       "read": [
         "function resolveLauncher(address launcher) view returns (address)",
